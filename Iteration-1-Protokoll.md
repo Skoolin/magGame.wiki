@@ -1,7 +1,3 @@
-# Iteration 1  
-
-## Protokoll  
-
 30.09.2017  
 
 ## TOPe  
