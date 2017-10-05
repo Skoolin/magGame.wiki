@@ -1,0 +1,1 @@
+While we test our game all the time, it is nice to have a test of a bigg group of people at the same time to test the stability of the framework. Also this is the first chance to show a greater audience, how the game can look like when it is done! While at this point 
