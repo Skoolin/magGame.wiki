@@ -1,3 +1,4 @@
+### 31. 12. 27
 The goal of the small demo is to have something to show. Then we can collect feedback and also better share our excitement for the game.  
 
 It will provide:
